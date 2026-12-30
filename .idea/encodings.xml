@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
+<<<<<<< HEAD
     <file url="file://$PROJECT_DIR$/ServiceRegistry/src/main/java" charset="UTF-8" />
+=======
+    <file url="file://$PROJECT_DIR$/demo/src/main/java" charset="UTF-8" />
+>>>>>>> 36fe6c8932d8265378861912a8b5602b1a91b1ba
   </component>
 </project>
